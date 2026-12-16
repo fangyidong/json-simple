@@ -378,13 +378,17 @@ including the list of behaviours that must not change.
 
 ## Other work
 
-Even in the AI era, R remains essential for statistics, data analysis, research,
-and reproducible work. Learning it adds a powerful new skill to your programming
-toolkit.
+I also write fiction. [*Echoes of the Weave*](https://books.saltgrade.com/echoes-of-the-weave/)
+is a science fantasy novel about the last city on Earth, a girl who maps the places
+it says do not exist, and a boy who wakes with something very old growing inside
+his mind.
 
-I wrote [*Master R Language in 30 Minutes*](https://www.amazon.com/dp/B0HGCTRHM5)
-for experienced Java, C, C++, C#, Python, and JavaScript programmers who want to
-learn R quickly and understand the mental model behind the language and tidyverse.
+It reads as fantasy. If you have ever trained a neural network, you may recognize
+what the runestones are doing.
+
+The prologue and first two chapters are
+[free to read](https://books.saltgrade.com/echoes-of-the-weave/read/prologue/).
+The book is on [Kindle](https://www.amazon.com/dp/B0HW7Q8X5N).
 
 ## License
 
